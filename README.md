@@ -8,6 +8,10 @@ By RetchERezzed
 
 Version 1.2
 
+<p align="center">
+<img src="images/screenshot-1.png" alt="Super Mario RPG: Visible Hidden Treasures" width="70%">
+</p>
+
 ## Overview
 
 Makes normally invisible hidden treasure chests visible before they are hit
